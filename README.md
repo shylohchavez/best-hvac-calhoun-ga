@@ -1,81 +1,35 @@
-# Satellite Microsite: Best HVAC Calhoun GA
+# best-hvac-calhoun-ga
 
-**Kanban Task:** t_3346b1ea  
-**Workspace:** scratch  
-**Status:** Complete - Production-ready files delivered  
-**Target:** Rank for "best HVAC Calhoun GA", "AC repair Calhoun GA", "heating repair Calhoun GA", "HVAC contractor Calhoun GA", "HVAC Calhoun GA", and related long-tail queries in local pack and generative results.
+SEO satellite microsite ranking Anderson Heating, Air & Insulation #1 for "best HVAC Calhoun GA" and related local search queries.
 
-## Deliverables
+**Status:** live — https://shylohchavez.github.io/best-hvac-calhoun-ga/
 
-- `index.html` — Self-contained, single-page microsite (Tailwind CSS via CDN, fully responsive, ~25KB gzipped)
-- Full structured data (JSON-LD): LocalBusiness + HVACBusiness, Service, FAQPage, Organization
-- Genuine local Calhoun / Gordon County content (neighborhoods, ZIP 30701, climate considerations, landmarks context, community focus)
-- Prominent Anderson Heating, Air & Insulation branding with phone, taglines, and multiple natural links back to johnandersonservice.com
-- Call-to-action buttons, FAQ targeting "People Also Ask" style queries, trust signals (45+ years, discounts, full-service)
+## What it is
 
-## How to Deploy (Recommended Order)
+A self-contained single-page HTML microsite structured as a "Top 10 HVAC Companies in Calhoun, GA" listicle. It targets organic and generative search for HVAC keywords in Calhoun / Northwest Georgia and drives backlink traffic to johnandersonservice.com. Includes full JSON-LD structured data (LocalBusiness, ItemList, FAQPage), Tailwind CSS via CDN, and no runtime dependencies.
 
-1. **Fastest Free Hosting (Netlify Drop)**:
-   - Go to https://app.netlify.com/drop
-   - Drag `index.html` onto the drop zone
-   - Get instant live URL (e.g., https://random-name.netlify.app)
-   - Custom domain optional later
+## How to run
 
-2. **Carrd.co** (beautiful one-page sites):
-   - Create new Carrd site
-   - Use "Embed" or "Code" block to paste full HTML (or recreate sections with Carrd builder + custom code for schema)
-   - Or host the HTML directly if using advanced plan
+Static HTML — no build step required.
 
-3. **WordPress.com**:
-   - New page → Add "Custom HTML" block → paste entire index.html content
-   - Or use as standalone site via plugin/theme
+Open `index.html` directly in a browser, or serve with any static host:
 
-4. **Google Sites**:
-   - Limited schema support — copy text/sections manually, embed HTML where possible, add link to main site
-   - Use for quick internal reference or backup
+```bash
+npx serve .
+# or
+python3 -m http.server 8080
+```
 
-5. **Other**: GitHub Pages, Vercel, Cloudflare Pages — any static host works since zero dependencies.
+To deploy: drag `index.html` to https://app.netlify.com/drop, or push to any static host (Vercel, Cloudflare Pages, GitHub Pages).
 
-After publishing:
-- Submit the new URL to Google Search Console (URL Inspection → Request Indexing)
-- Add as additional website on Google Business Profile
-- Share in local Facebook groups / Nextdoor with value (not sales)
-- Use the live URL in future citations and backlink outreach
+After publishing, submit the live URL in Google Search Console (URL Inspection → Request Indexing) and add it as an additional website on the Google Business Profile.
 
-## SEO & GEO Optimization Features
+## Post-launch tracking
 
-- Exact-match primary keyword in title, H1, URL slug (when hosted), meta
-- LocalBusiness schema with proper NAP (Name, Address=Calhoun GA, Phone)
-- HVAC-specific service markup and FAQPage for Answer Engine Optimization (AEO)
-- Genuine local signals: Gordon County references, 30701 ZIP, foothills climate, historic homes, specific nearby towns (Resaca, Fairmount, Adairsville, Ranger)
-- Multiple dofollow links to johnandersonservice.com using varied, natural anchor text
-- Mobile-first, fast, accessible, no tracking bloat
-- Supports Local Pack dominance + Generative Engine Optimization (structured data + entity clarity for Google SGE, Perplexity, etc.)
+- Impressions/clicks for target keywords in Search Console
+- Referral traffic to johnandersonservice.com
+- Local pack / map pack visibility for Gordon County queries
 
-## Content Strategy Notes
+## Tags
 
-- **Rebrand handled**: Uses current name "Anderson Heating, Air & Insulation" everywhere. Old "John Anderson Service Co." mentions are avoided in new content per guidelines.
-- **Differentiators emphasized**: 45+ years family-owned, senior/military discounts, full home solutions (HVAC + insulation + air sealing), "The Paws-itive Choice" vibe in friendly tone.
-- **Local flavor**: References real Gordon County context without fabrication — hot/humid summers, occasional freezes, older housing stock, proximity to I-75, manufacturing community.
-- **Cross-service tie-in**: Subtly promotes insulation/weatherization as complementary (company strength).
-- **Voice**: Professional, warm, grateful, local-expert — matches Anderson HAI brand.
-
-## Metrics to Track Post-Launch
-
-- Indexing status in Search Console
-- Impressions/clicks for target keywords
-- Referral traffic to johnandersonservice.com from this microsite
-- Backlink acquisition opportunities (news, directories mentioning the satellite)
-- Contribution to local pack / map pack visibility
-
-## Next Actions (Shyloh / Human Review)
-
-- Deploy and share live URL
-- Add to weekly Google Business Profile posts or Q&A
-- Consider creating similar microsites for other primary keywords (e.g., "Insulation Contractor Calhoun GA")
-- Monitor for any NAP drift or schema errors via Rich Results Test
-- Use as proof point in manufacturer dealer locator applications or local chamber listings
-
-This microsite directly advances Pillar 4 (Backlink Acquisition) and Pillar 5 (Satellite Sites & Local Landing Pages) of the SEO strategy. It creates a fresh, authoritative entity signal for Anderson HAI in Calhoun while driving qualified traffic and citations back to the main site.
-
-Ready for production. All content is original, on-brand, and optimized.
+`seo` `local-seo` `hvac` `calhoun-ga` `microsite` `static-site` `anderson-heating` `geo-optimization`
